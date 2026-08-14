@@ -26,6 +26,8 @@ I'm a Frontend Engineer passionate about turning ideas <br /> and designs into r
 
 ### 🧑🏽‍💻 About Me
 
+<img src="https://komarev.com/ghpvc/?username=princeleo400&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile views" />
+
 I am a passionate, results-driven **Software Engineer** specializing in building modern web applications, robust APIs, and high-performance digital experiences.
 
 - 💻 **Core Focus**: Modern Fullstack & Frontend Engineering (**React**, **Next.js**, **TypeScript**, **Node.js**)
@@ -120,7 +122,6 @@ I am a passionate, results-driven **Software Engineer** specializing in building
 
 ⭐ If you find something useful here, consider giving the repository a star.
 
-<img src="https://komarev.com/ghpvc/?username=princeleo400&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile views" />
 
 <br />
 </div>
