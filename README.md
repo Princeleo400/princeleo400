@@ -51,11 +51,13 @@ I am a passionate, results-driven **Software Engineer** specializing in building
 
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
 </p>
 
 #### ⚙️ Backend, Databases & Validation
@@ -75,30 +77,40 @@ I am a passionate, results-driven **Software Engineer** specializing in building
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
   <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
 </p>
 
 ---
 
 ### 📊 GitHub Activity & Stats
 
-<div align="center">
+<div align="left">
+  <img src="https://github-readme-stats.shion.dev/api?username=princeleo400&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false" />
   <img src="https://github-readme-stats.vercel.app/api?username=princeleo400&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princeleo400&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
 </div>
 
-<div align="center" style="margin-top: 10px;">
+<div align="left" style="margin-top: 10px;">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=princeleo400&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+<div align="left">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=princeleo400&theme=github_dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" height="150" />
+</div>
 
-<div align="center" style="margin-top: 20px;">
+<div align="left" style="margin-top: 20px;">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=princeleo400&theme=tokyo-night&hide_border=true&custom_title=My%20GitHub%20Activity" alt="Activity Graph">
 </div>
 
 ---
 
+### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+
+---
+
 ### 🌐 Let's Connect
 
-<div align="center">
+<div align="left">
   <a href="https://linkedin.com/in/chukwuemeka-ohaga" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -112,16 +124,10 @@ I am a passionate, results-driven **Software Engineer** specializing in building
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
-  <br /><br />
+  <br />
 
-💬 Open to interesting ideas, collaborations and opportunities.
-
-</div>
-
-<div align="center">
-
+💬 Open to interesting ideas, collaborations and opportunities. <br />
 ⭐ If you find something useful here, consider giving the repository a star.
 
-
-<br />
 </div>
+
